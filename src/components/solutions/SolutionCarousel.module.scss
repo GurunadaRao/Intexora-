@@ -1,0 +1,114 @@
+.section {
+  padding: 64px 0;
+  background-color: var(--color-white);
+  overflow-x: clip;
+
+  @media (max-width: 768px) {
+    padding: 48px 0;
+  }
+}
+
+.sectionMuted {
+  background-color: var(--color-bg-secondary);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.headerRow {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.headerControls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.marqueeViewport {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding: 8px 0 12px;
+
+  &:hover .marqueeTrack,
+  &:focus-within .marqueeTrack {
+    animation-play-state: paused;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    overflow-x: auto;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+}
+
+.marqueeTrack {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: solutionMarquee var(--marquee-duration, 36s) linear infinite;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+.marqueeGroup {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 20px;
+  padding-right: 20px;
+  flex-shrink: 0;
+
+  @media (max-width: 768px) {
+    gap: 16px;
+    padding-right: 16px;
+  }
+}
+
+.marqueeClone {
+  @media (prefers-reduced-motion: reduce) {
+    display: none;
+  }
+}
+
+.slideItem {
+  flex: 0 0 340px;
+  width: 340px;
+  min-width: 0;
+  display: flex;
+
+  > * {
+    width: 100%;
+  }
+
+  @media (max-width: 1120px) {
+    flex: 0 0 310px;
+    width: 310px;
+  }
+
+  @media (max-width: 640px) {
+    flex: 0 0 280px;
+    width: 280px;
+  }
+}
+
+@keyframes solutionMarquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}

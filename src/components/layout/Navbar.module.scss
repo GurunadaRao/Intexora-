@@ -1,0 +1,133 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  background-color: var(--color-white);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  height: 76px;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  color: var(--color-heading);
+  font-size: 1.375rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  flex-shrink: 0;
+}
+
+.logoDot {
+  color: var(--color-primary);
+}
+
+.logoSub {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+
+  @media (max-width: 1080px) {
+    display: none;
+  }
+}
+
+.navList {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+
+  @media (max-width: 1260px) {
+    gap: 16px;
+  }
+}
+
+.navItem {
+  position: relative;
+}
+
+.navLink,
+.dropdownTrigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 40px;
+  font-size: var(--md-sys-typescale-label-large-size);
+  font-weight: 500;
+  color: var(--md-sys-color-on-surface);
+  padding: 8px 10px;
+  border-radius: var(--md-sys-shape-corner-small);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  position: relative;
+  transition:
+    color var(--transition-fast),
+    background-color var(--transition-fast);
+  white-space: nowrap;
+
+  &:hover {
+    color: var(--md-sys-color-primary);
+    background-color: var(--md-sys-state-hover-primary);
+  }
+}
+
+.active {
+  color: var(--md-sys-color-primary);
+  font-weight: 600;
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    bottom: 2px;
+    height: 2px;
+    background-color: var(--md-sys-color-primary);
+    border-radius: var(--md-sys-shape-corner-full);
+  }
+}
+
+.chevron {
+  transition: transform var(--transition-fast);
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.ctaDesktop {
+  @media (max-width: 1080px) {
+    display: none;
+  }
+}
+
+.actions .menuButton {
+  display: none;
+
+  @media (max-width: 1080px) {
+    display: inline-flex;
+  }
+}
