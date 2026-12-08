@@ -40,7 +40,7 @@ export default function BlogPage() {
               <h2 className={styles.blockTitle}>Articles Pending Company Approval</h2>
               <p style={{ marginBottom: 20 }}>
                 The Intexora Global blog architecture is active and ready. Approved articles added to{" "}
-                <code>src/data/blogs.ts</code> with <code>published: true</code> automatically unlock
+                <code>src/data/blogs.ts</code> with <code>published: true</code> automatically show
                 the Blog navigation link, listing page, detail routes, and sitemap entries.
               </p>
               <Button href="/solutions" variant="primary" size="sm">

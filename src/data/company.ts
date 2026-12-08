@@ -49,7 +49,7 @@ export const COMPANY_INFO: CompanyInfo = {
     label: "ABOUT INTEXORA",
     heading: "Digital Innovation Meets Intelligent Engineering",
     verifiedSummary:
-      "INTEXORA Global operates at the intersection of creative digital product design and practical engineering—helping organizations bring customized websites, applications, connected IoT devices, and tailored hardware systems from concept to real-world deployment.",
+      "INTEXORA Global operates at the intersection of creative digital product design and practical engineering—helping organizations bring customized websites, applications, connected IoT devices, and custom hardware systems from concept to real-world deployment.",
     proposedPositioning:
       "By uniting software product design with embedded electronics and mechanical engineering, Intexora Global eliminates handoff gaps between physical hardware teams and customer-facing digital interfaces.",
     image: "/images/company/about-hero-3d.png",
@@ -60,7 +60,7 @@ export const COMPANY_INFO: CompanyInfo = {
         id: "mission",
         title: "Our Mission",
         description:
-          "Deliver practical software platforms and customized engineering products tailored around clear client requirements and measurable utility.",
+          "Deliver practical software platforms and customized engineering products built around clear client requirements and measurable utility.",
         icon: "target",
       },
       {
@@ -93,7 +93,7 @@ export const WHY_CHOOSE_ITEMS: WhyChooseItem[] = [
     id: "unified-domains",
     title: "Digital & Engineering Integration",
     description:
-      "Connect physical IoT devices, embedded systems, and custom electronics seamlessly with web portals and mobile applications.",
+      "Connect physical IoT devices, embedded systems, and custom electronics with web portals and mobile applications.",
     icon: "layers",
   },
   {

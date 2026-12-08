@@ -4,8 +4,10 @@ import Link from "next/link";
 import Container from "@/components/ui/Container";
 import SectionHeading from "@/components/ui/SectionHeading";
 import Badge from "@/components/ui/Badge";
+import MotionReveal from "@/components/ui/MotionReveal";
 import { ArrowRightIcon } from "@/components/ui/Icons";
 import { PROJECTS } from "@/data/projects";
+import styles from "./FeaturedProjects.module.scss";
 
 export default function FeaturedProjects() {
   const publishedProjects = PROJECTS.filter((p) => p.published);
@@ -15,67 +17,43 @@ export default function FeaturedProjects() {
   }
 
   return (
-    <section
-      style={{
-        padding: "72px 0",
-        backgroundColor: "var(--color-bg-secondary)",
-        borderTop: "1px solid var(--color-border)",
-      }}
-    >
+    <section className={styles.section}>
       <Container>
         <SectionHeading
           title="Featured Projects"
-          description="Selected verified software and hardware engineering engagements delivered by Intexora Global."
+          description="Software and hardware work we have delivered for clients."
         />
-        <div
-          style={{
-            marginTop: 40,
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))",
-            gap: 24,
-          }}
-        >
-          {publishedProjects.map((project) => (
-            <Link
-              key={project.id}
-              href={`/portfolio/${project.slug}`}
-              style={{
-                border: "1px solid var(--color-border)",
-                borderRadius: "var(--radius-lg)",
-                backgroundColor: "var(--color-white)",
-                overflow: "hidden",
-                display: "flex",
-                flexDirection: "column",
-              }}
-            >
-              <div style={{ position: "relative", aspectRatio: "16 / 10" }}>
-                <Image
-                  src={project.image}
-                  alt={project.imageAlt}
-                  fill
-                  sizes="(max-width: 768px) 100vw, 400px"
-                  style={{ objectFit: "cover" }}
-                />
-              </div>
-              <div style={{ padding: 22 }}>
-                <Badge variant="orangeSoft">{project.categoryLabel}</Badge>
-                <h3 style={{ marginTop: 10, marginBottom: 8 }}>{project.title}</h3>
-                <p style={{ fontSize: "0.9rem", marginBottom: 14 }}>{project.overview}</p>
-                <span
-                  style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    gap: 6,
-                    fontSize: "0.875rem",
-                    fontWeight: 700,
-                    color: "var(--color-primary-accessible)",
-                  }}
-                >
-                  <span>View Project</span>
-                  <ArrowRightIcon size={15} />
-                </span>
-              </div>
-            </Link>
+        <div className={styles.grid}>
+          {publishedProjects.map((project, i) => (
+            <MotionReveal key={project.id} delay={i * 0.1}>
+              <Link href={`/portfolio/${project.slug}`} className={styles.card}>
+                <div className={styles.media}>
+                  <Image
+                    src={project.image}
+                    alt={project.imageAlt}
+                    fill
+                    sizes="(max-width: 768px) 100vw, 400px"
+                    style={{ objectFit: "contain", padding: 28 }}
+                  />
+                </div>
+                <div className={styles.body}>
+                  <Badge variant="orangeSoft">{project.categoryLabel}</Badge>
+                  <h3 style={{ marginTop: 10, marginBottom: 8 }}>{project.title}</h3>
+                  <p style={{ fontSize: "0.9rem", marginBottom: 14 }}>{project.overview}</p>
+                  <div className={styles.chips}>
+                    {project.technologiesUsed.slice(0, 4).map((t) => (
+                      <span key={t} className={styles.chip}>
+                        {t}
+                      </span>
+                    ))}
+                  </div>
+                  <span className={styles.cta}>
+                    <span>View Project</span>
+                    <ArrowRightIcon size={15} />
+                  </span>
+                </div>
+              </Link>
+            </MotionReveal>
           ))}
         </div>
       </Container>

@@ -58,7 +58,7 @@ const STAGE_DETAILS: Record<string, StageDetails> = {
   },
   "05": {
     summary:
-      "Finalized digital builds, brand asset packages, and validated physical prototypes or documentation are prepared for seamless operational handover.",
+      "Finalized digital builds, brand asset packages, and validated physical prototypes or documentation are prepared for smooth operational handover.",
     activities: [
       "Production deployment and domain configuration guidance",
       "Organized vector, print, and digital creative asset delivery",

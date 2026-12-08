@@ -56,7 +56,7 @@ export const CAPABILITY_CARDS: CapabilityCardProps[] = [
     kicker: "UNIFIED SYSTEMS",
     title: "Digital & Engineering Integration",
     description:
-      "Connect physical IoT devices, embedded systems, and custom electronics seamlessly with web portals and mobile applications.",
+      "Connect physical IoT devices, embedded systems, and custom electronics with web portals and mobile applications.",
     footnote: "CONNECTED DEVICE ECOSYSTEMS",
     gridArea: "integration",
     variant: "wide",

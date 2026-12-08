@@ -29,7 +29,7 @@ export const HARDWARE_SOLUTIONS: Solution[] = [
     benefits: [
       "Improves visibility across distributed environments and equipment",
       "Bridges physical sensing hardware with actionable digital reporting",
-      "Tailored to specific site and project constraints rather than rigid off-the-shelf bundles",
+      "Custom to specific site and project constraints rather than rigid off-the-shelf bundles",
     ],
     applications: [
       "Environmental & Facility Monitoring",
@@ -68,7 +68,7 @@ export const HARDWARE_SOLUTIONS: Solution[] = [
     features: [
       "Unified local and companion-app control experience",
       "Clean architectural hardware aesthetics matching modern interiors",
-      "Tailored automation rules built around occupant routines",
+      "Custom automation rules built around occupant routines",
       "Scalable from single rooms to full residential deployments",
     ],
     benefits: [
@@ -100,7 +100,7 @@ export const HARDWARE_SOLUTIONS: Solution[] = [
     shortDescription:
       "Specialized embedded solutions designed for dedicated electronic and engineering applications.",
     description:
-      "We develop dedicated microcontroller-based embedded systems and custom hardware modules tailored to deterministic control, sensing, and industrial or commercial product functions.",
+      "We develop dedicated microcontroller-based embedded systems and custom hardware modules built for deterministic control, sensing, and industrial or commercial product functions.",
     heroImage: "/images/hardware/embedded-systems/embedded-board.jpg",
     heroImageAlt: "Illustrative microcontroller embedded system circuit board diagram",
     icon: "cpu",
@@ -117,7 +117,7 @@ export const HARDWARE_SOLUTIONS: Solution[] = [
       "Structured debugging and validation before handover",
     ],
     benefits: [
-      "Delivers reliable, dedicated control tailored to your exact product function",
+      "Delivers reliable, dedicated control built for your exact product function",
       "Avoids bloated general-purpose hardware costs",
       "Establishes a clear foundation for product iteration and manufacturing",
     ],
@@ -157,7 +157,7 @@ export const HARDWARE_SOLUTIONS: Solution[] = [
     ],
     features: [
       "Engineered from functional specifications and operating conditions",
-      "Seamless coordination with custom mechanical enclosures and PCB layouts",
+      "Coordinated work with custom mechanical enclosures and PCB layouts",
       "Clear documentation of interfaces and operational behavior",
       "Iterative prototyping for rapid stakeholder review",
     ],
@@ -190,7 +190,7 @@ export const HARDWARE_SOLUTIONS: Solution[] = [
     shortDescription:
       "Customized mechanical components and engineering solutions designed around specific application requirements.",
     description:
-      "We design customized mechanical assemblies, protective product enclosures, brackets, and precision hardware components tailored to fit your electronic systems and physical deployment environments.",
+      "We design customized mechanical assemblies, protective product enclosures, brackets, and precision hardware components built for fit your electronic systems and physical deployment environments.",
     heroImage: "/images/hardware/mechanical/custom-mechanical.jpg",
     heroImageAlt: "Illustrative CAD mechanical assembly and precision component engineering diagram",
     icon: "gears",
@@ -233,9 +233,9 @@ export const HARDWARE_SOLUTIONS: Solution[] = [
     category: "hardware",
     categoryLabel: "Hardware & Engineering",
     shortDescription:
-      "Printed circuit board design and manufacturing coordination tailored to electronic product requirements.",
+      "Printed circuit board design and manufacturing coordination built for electronic product requirements.",
     description:
-      "We support schematic capture, printed circuit board layout, and manufacturing coordination tailored to your custom electronic and embedded hardware designs.",
+      "We support schematic capture, printed circuit board layout, and manufacturing coordination built for your custom electronic and embedded hardware designs.",
     heroImage: "/images/hardware/pcb/pcb-design.jpg",
     heroImageAlt: "Illustrative printed circuit board layout and copper routing diagram",
     icon: "diagram",
@@ -269,6 +269,6 @@ export const HARDWARE_SOLUTIONS: Solution[] = [
     published: true,
     seoTitle: "PCB Design & Manufacturing | Hardware & Engineering",
     seoDescription:
-      "Printed circuit board design, layout, and manufacturing coordination tailored to electronic requirements by Intexora Global.",
+      "Printed circuit board design, layout, and manufacturing coordination built for electronic requirements by Intexora Global.",
   },
 ];

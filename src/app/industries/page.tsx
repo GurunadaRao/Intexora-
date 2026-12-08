@@ -23,7 +23,7 @@ export default function IndustriesPage() {
         label="INDUSTRIES & APPLICATIONS"
         titlePrefix="Practical Technology Across"
         titleHighlight="Real Sectors."
-        description="Select a sector below to see how Intexora Global aligns web interfaces, custom applications, connected IoT hardware, and tailored engineering to real operational demands."
+        description="Select a sector below to see how Intexora Global aligns web interfaces, custom applications, connected IoT hardware, and custom engineering to real operational demands."
         imageSrc="/images/industries/industries-hero-3d.png"
         imageAlt="3D connected technologies across industrial, smart home, software, and engineering domains"
         actions={
@@ -65,7 +65,7 @@ export default function IndustriesPage() {
 
       <CTASection
         title="Have a Specialized Sector Requirement?"
-        description="Our software and hardware engineering teams scope practical systems tailored directly to your environment and workflow."
+        description="Our software and hardware engineering teams scope practical systems built for your environment and workflow."
         primaryLabel="Let's Talk"
         primaryHref="/request-quote"
         secondaryLabel="Contact Us"

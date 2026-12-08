@@ -53,7 +53,7 @@
   display: inline-block;
   font-size: 0.875rem;
   font-weight: 700;
-  color: var(--color-primary);
+  color: var(--color-primary-accessible);
   margin-bottom: 10px;
 }
 
@@ -110,7 +110,7 @@
   border-radius: 50%;
   border: 1px solid var(--color-primary);
   background-color: var(--color-primary-light);
-  color: var(--color-primary);
+  color: var(--color-primary-accessible);
   display: inline-flex;
   align-items: center;
   justify-content: center;

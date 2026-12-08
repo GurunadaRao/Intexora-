@@ -55,7 +55,7 @@ function CounterNumber({ value, suffix }: { value: number; suffix: string }) {
       style={{
         fontSize: "clamp(2rem, 3vw, 2.75rem)",
         fontWeight: 800,
-        color: "var(--color-primary)",
+        color: "var(--color-primary-accessible)",
         lineHeight: 1.1,
       }}
     >

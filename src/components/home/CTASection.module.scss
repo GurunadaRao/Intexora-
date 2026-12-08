@@ -23,7 +23,9 @@
 }
 
 .banner {
-  background-color: var(--md-sys-color-primary);
+  background:
+    radial-gradient(circle at 90% 0%, rgba(255, 107, 0, 0.35), transparent 55%),
+    linear-gradient(135deg, var(--color-ink) 0%, var(--color-ink-soft) 100%);
   color: var(--md-sys-color-on-primary);
   border-radius: var(--md-sys-shape-corner-extra-large);
   padding: 44px 48px;

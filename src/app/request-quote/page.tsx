@@ -12,7 +12,7 @@ import { CheckCircleIcon, MailIcon } from "@/components/ui/Icons";
 export const metadata: Metadata = buildPageMetadata({
   title: "Request a Quote",
   description:
-    "Request a tailored quotation for Intexora Global Software & Digital Solutions or Hardware & Engineering Solutions.",
+    "Request a custom quotation for Intexora Global Software & Digital Solutions or Hardware & Engineering Solutions.",
   path: "/request-quote",
 });
 

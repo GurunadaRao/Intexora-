@@ -84,7 +84,7 @@ export const INDUSTRIES: IndustryItem[] = [
     name: "Business Operations & Brand Communication",
     shortTitle: "Business Operations",
     description:
-      "Tailored internal applications, brand guidelines, and brochure/graphic collateral that unify company communications.",
+      "Custom internal applications, brand guidelines, and brochure/graphic collateral that unify company communications.",
     imageSrc: "/images/industries/business-communication.webp",
     imageAlt:
       "3D mobile application dashboards and connected enterprise brand interface screens in orange and white",

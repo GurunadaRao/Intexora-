@@ -18,7 +18,7 @@ interface CTASectionProps {
 
 export default function CTASection({
   title = "Have a Software or Hardware Requirement?",
-  description = "Share your goals and technical scope to receive a tailored project quotation from our engineering and digital product teams.",
+  description = "Share your goals and technical scope to receive a custom project quotation from our engineering and digital product teams.",
   primaryLabel = "Get in Touch",
   primaryHref = "/request-quote",
   secondaryLabel = "Explore Solutions",
@@ -41,12 +41,12 @@ export default function CTASection({
               <p className={styles.desc}>{description}</p>
             </div>
             <div className={styles.actions}>
-              <Button href={primaryHref} variant="white" size="lg">
+              <Button href={primaryHref} variant="primary" size="lg">
                 <span>{primaryLabel}</span>
                 <ArrowUpRightIcon size={17} />
               </Button>
               {secondaryLabel && secondaryHref && (
-                <Button href={secondaryHref} variant="dark" size="lg">
+                <Button href={secondaryHref} variant="white" size="lg">
                   {secondaryLabel}
                 </Button>
               )}

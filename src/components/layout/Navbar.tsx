@@ -59,6 +59,14 @@ export default function Navbar() {
     setMobileOpen(false);
   }, [pathname, clearCloseTimer]);
 
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
   useEffect(() => {
     return () => {
       if (closeTimerRef.current) {
@@ -106,7 +114,7 @@ export default function Navbar() {
   };
 
   return (
-    <header className={styles.header}>
+    <header className={cn(styles.header, scrolled && styles.scrolled)}>
       <Container>
         <div className={styles.inner}>
           <Link href="/" className={styles.logo} aria-label={`${COMPANY_INFO.name} Home`}>

@@ -68,6 +68,10 @@
 
 .highlight {
   color: var(--md-sys-color-tertiary);
+  background: var(--gradient-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .description {
@@ -146,7 +150,7 @@
   border-radius: 50%;
   background-color: var(--color-white);
   border: 1px solid var(--color-border);
-  color: var(--color-primary);
+  color: var(--color-primary-accessible);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -201,6 +205,11 @@
   margin: 0 auto;
   aspect-ratio: 10 / 7;
   background-color: transparent;
+  animation: heroFloat 6s ease-in-out infinite;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
 
   @media (max-width: 1024px) {
     max-width: 440px;
@@ -208,6 +217,16 @@
 
   @media (max-width: 640px) {
     max-width: min(100%, 340px);
+  }
+}
+
+@keyframes heroFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
   }
 }
 

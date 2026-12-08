@@ -21,7 +21,7 @@ const INDUSTRY_DETAILS: Record<string, IndustryDetail> = {
     requirements: [
       "Fast, credible corporate web presences and customer portals",
       "Consistent logo marks, typography systems, and product visuals",
-      "Custom web applications tailored to internal or client workflows",
+      "Custom web applications built for internal or client workflows",
     ],
     softwareLinks: [
       { label: "Website Development", href: "/solutions/software/website-development" },
@@ -95,7 +95,7 @@ const INDUSTRY_DETAILS: Record<string, IndustryDetail> = {
   },
   "ind-business-ops": {
     requirements: [
-      "Cohesive digital tools and portals tailored to team workflows",
+      "Cohesive digital tools and portals built for team workflows",
       "Print-ready and digital brochures, sales decks, and visual collateral",
       "Memorable corporate brand identity across touchpoints",
     ],

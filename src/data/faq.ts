@@ -13,7 +13,7 @@ export const FAQ_ITEMS: FAQItem[] = [
     category: "Software Questions",
     question: "Can customers request customized websites or software applications?",
     answer:
-      "Yes. We develop tailored corporate websites, landing pages, web applications, and mobile interfaces built around your specific functional requirements and brand identity rather than forcing rigid templates.",
+      "Yes. We develop custom corporate websites, landing pages, web applications, and mobile interfaces built around your specific functional requirements and brand identity rather than forcing rigid templates.",
   },
   {
     id: "faq-hw-1",
@@ -41,6 +41,6 @@ export const FAQ_ITEMS: FAQItem[] = [
     category: "Quotation and Enquiry Questions",
     question: "Can customers request product information or combined software + hardware solutions?",
     answer:
-      "Yes. Many projects—such as IoT or Home Automation—combine physical hardware modules with web or mobile software interfaces. Use our quotation form or contact contact@intexoraglobal.com to request detailed solution and product information tailored to your requirements.",
+      "Yes. Many projects—such as IoT or Home Automation—combine physical hardware modules with web or mobile software interfaces. Use our quotation form or contact contact@intexoraglobal.com to request detailed solution and product information built for your requirements.",
   },
 ];

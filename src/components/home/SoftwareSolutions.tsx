@@ -9,7 +9,7 @@ export default function SoftwareSolutions() {
     <SolutionCarousel
       id="software-solutions"
       title="Software & Digital Solutions"
-      description="Websites, custom applications, brand identity systems, and visual communications tailored around user clarity."
+      description="Websites, custom applications, brand identity systems, and visual communications built around user clarity."
       ctaLabel="All Software Solutions"
       ctaHref="/solutions/software"
       items={items}

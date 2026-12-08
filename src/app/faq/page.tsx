@@ -62,7 +62,7 @@ export default function FAQPage() {
 
       <CTASection
         title="Need Additional Project Details?"
-        description="Reach out to our team directly or share your requirements for a tailored technical quotation."
+        description="Reach out to our team directly or share your requirements for a custom technical quotation."
         primaryLabel="Let's Talk"
         primaryHref="/request-quote"
         secondaryLabel="Contact Us"

@@ -56,7 +56,7 @@ export const SOFTWARE_SOLUTIONS: Solution[] = [
     shortDescription:
       "User-friendly mobile and web applications designed around business requirements and customer needs.",
     description:
-      "We develop custom mobile and web applications tailored to specific operational workflows, customer portals, and connected device interfaces—prioritizing intuitive usability and dependable architecture.",
+      "We develop custom mobile and web applications built for specific operational workflows, customer portals, and connected device interfaces—prioritizing intuitive usability and dependable architecture.",
     heroImage: "/images/software/applications/app-dev.png",
     heroImageAlt: "3D orange and white smartphones showing clean modular mobile application interfaces",
     icon: "smartphone",
@@ -67,7 +67,7 @@ export const SOFTWARE_SOLUTIONS: Solution[] = [
       "Application interface design",
     ],
     features: [
-      "User-centered interface design tailored to daily operational tasks",
+      "User-centered interface design built for daily operational tasks",
       "Modular front-end and API-ready data structures",
       "Support for companion dashboards and connected IoT/hardware interfaces",
       "Cross-device responsiveness and structured form workflows",
@@ -90,7 +90,7 @@ export const SOFTWARE_SOLUTIONS: Solution[] = [
     published: true,
     seoTitle: "Application Development | Software & Digital Solutions",
     seoDescription:
-      "Custom web and mobile application development and interface design tailored to business requirements.",
+      "Custom web and mobile application development and interface design built for business requirements.",
   },
   {
     id: "sw-logo-design",
@@ -119,7 +119,7 @@ export const SOFTWARE_SOLUTIONS: Solution[] = [
     ],
     benefits: [
       "Creates immediate brand recognition across websites, products, and print",
-      "Elevates professional credibility during enterprise and B2B reviews",
+      "Builds credibility during enterprise and B2B reviews",
       "Maintains visual consistency as your product catalog grows",
     ],
     applications: [

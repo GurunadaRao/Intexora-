@@ -29,7 +29,7 @@ const SOFTWARE_PILLARS = [
   {
     icon: "smartphone" as const,
     title: "Custom App Interfaces",
-    text: "Web portals and mobile companion applications tailored around operational workflows.",
+    text: "Web portals and mobile companion applications built around operational workflows.",
   },
   {
     icon: "bezier" as const,
@@ -149,7 +149,7 @@ export default function SoftwareSolutionsCategoryPage() {
 
       <CTASection
         title="Start Your Website, App, or Brand Identity Project"
-        description="Select your digital solution and share your requirements for a tailored proposal and development plan."
+        description="Select your digital solution and share your requirements for a custom proposal and development plan."
         primaryLabel="Request a Quote"
         primaryHref="/request-quote?category=software&solution=website-development"
         secondaryLabel="Contact Our Team"

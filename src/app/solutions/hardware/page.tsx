@@ -44,7 +44,7 @@ const HARDWARE_DISCIPLINES = [
   {
     icon: "cog" as const,
     title: "Custom Electronics & Mechanical",
-    text: "Specialized circuit assemblies integrated seamlessly inside precision 3D mechanical enclosures.",
+    text: "Specialized circuit assemblies built into precision 3D mechanical enclosures.",
   },
   {
     icon: "circuit" as const,

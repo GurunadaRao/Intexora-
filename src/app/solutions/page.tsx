@@ -183,7 +183,7 @@ export default function AllSolutionsPage() {
 
       <CTASection
         title="Need Integrated Software & Hardware Delivery?"
-        description="Discuss connected product ecosystems where mobile or web interfaces pair seamlessly with custom electronics and enclosures."
+        description="Discuss connected product ecosystems where mobile or web interfaces pair with custom electronics and enclosures."
         primaryLabel="Let's Talk"
         primaryHref="/request-quote"
         secondaryLabel="View Our Process"

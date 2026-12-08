@@ -47,7 +47,7 @@
   border-radius: 50%;
   background-color: #fff0e5;
   border: 1px solid rgba(255, 102, 0, 0.22);
-  color: var(--color-primary);
+  color: var(--color-primary-accessible);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -82,7 +82,7 @@
   transition: color var(--transition-fast);
 
   &:hover {
-    color: var(--color-primary);
+    color: var(--color-primary-accessible);
   }
 
   &:focus-visible {

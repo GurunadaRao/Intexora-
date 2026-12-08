@@ -5,7 +5,8 @@
   transition:
     background-color var(--transition-fast),
     border-color var(--transition-fast),
-    transform var(--transition-fast);
+    transform var(--transition-fast),
+    box-shadow var(--transition-fast);
 }
 
 .outlined {
@@ -25,7 +26,8 @@
 
 .hoverable:hover {
   border-color: var(--md-sys-color-primary);
-  transform: translateY(-2px);
+  transform: translateY(-4px);
+  box-shadow: 0 14px 34px -12px rgba(196, 77, 0, 0.28);
 }
 
 .highlighted {

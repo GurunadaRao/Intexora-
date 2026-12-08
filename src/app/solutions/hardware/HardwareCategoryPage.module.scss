@@ -48,7 +48,7 @@
   height: 40px;
   border-radius: 50%;
   background-color: var(--color-primary-light);
-  color: var(--color-primary);
+  color: var(--color-primary-accessible);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -152,7 +152,7 @@
 }
 
 .checkIcon {
-  color: var(--color-primary);
+  color: var(--color-primary-accessible);
   flex-shrink: 0;
   margin-top: 2px;
 }
@@ -199,7 +199,7 @@
 }
 
 .sectorArrow {
-  color: var(--color-primary);
+  color: var(--color-primary-accessible);
   flex-shrink: 0;
   transition: transform var(--transition-fast);
 }
