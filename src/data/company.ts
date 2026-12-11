@@ -131,4 +131,15 @@ export const TRUSTED_PARTNERS: PartnerLogo[] = [];
 
 export const IMPACT_STATS: CompanyStat[] = [];
 
-export const TESTIMONIALS: TestimonialItem[] = [];
+export const TESTIMONIALS: TestimonialItem[] = [
+  {
+    id: "speedmoneyplus-suresh",
+    customerName: "Suresh",
+    companyName: "SpeedMoneyPlus",
+    designation: "Founder",
+    rating: 5,
+    feedback:
+      "Intexora turned our vision into a fast, reliable application that our users trust every day. The team understood our requirements quickly, communicated clearly, and delivered a polished product that helped SpeedMoneyPlus move faster with confidence.",
+    published: true,
+  },
+];

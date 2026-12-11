@@ -31,6 +31,7 @@ export interface TestimonialItem {
   companyName: string;
   designation: string;
   feedback: string;
+  rating?: number;
   logoUrl?: string;
   published: boolean;
 }

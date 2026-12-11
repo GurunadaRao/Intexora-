@@ -4,6 +4,7 @@ import HeroSection from "@/components/home/HeroSection";
 import TrustedBrands from "@/components/home/TrustedBrands";
 import AboutSection from "@/components/home/AboutSection";
 import SolutionsOverview from "@/components/home/SolutionsOverview";
+import AiApplications from "@/components/home/AiApplications";
 import SoftwareSolutions from "@/components/home/SoftwareSolutions";
 import HardwareSolutions from "@/components/home/HardwareSolutions";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
@@ -32,6 +33,7 @@ export default function HomePage() {
       <TrustedBrands />
       <AboutSection />
       <SolutionsOverview />
+      <AiApplications />
       <SoftwareSolutions />
       <HardwareSolutions />
       <WhyChooseUs />
